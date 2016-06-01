@@ -7,38 +7,19 @@ Welcome to the MediaPlaybackFramework wiki!
 	Media Frameworks is a cross platform, cross language open media authoring, logging and playback API that strives towards open standards and simplicity. 
 
 
-
-Diagram
-
 Pilot Version Phase
 	Lightweight approach, all browser based implementation. Create the simplest possible testable framework. Focus on images and simple transitions. Images will be tagged with XMP metadata this data will be parses into a MediaFrameworks scene file when it is uploaded.
 	
-		Scene : collection of media objects and authoring/playback parameters
-		Parameter : Name value pair that the API understands
-		Theme : collection of tags (tag set). Themes can use simplified Boolean logic to create sets of tags. We currently support AND, OR and ()
-		Tag : keyword(s) for a media object
+Media Frameworks Language
+
+*Scene : collection of media objects and authoring/playback parameters
+*Parameter : Name value pair that the API understands
+*Theme : collection of tags (tag set). Themes can use simplified Boolean logic to create sets of tags. We currently support AND, OR and ()
+*Tag : keyword(s) for a media object
+
+
 	
-	JSON for Scene :
-		Advantage : Simple syntax
-		Disadvantage : Possible logical and parsing errors. Maybe need a lint checker
-	Azure
-		Advantage : Azure made it very easy to deploy and scale web services, blob storage and mongoDB
-		Disadvantage :  Not free costing us about $100 a month to maintain
-	Node.js 
-		Advantage : 
-		Disadvantage :
-	Web Services
-		Vimeo 
-			Advantage : Open and can be free. Tags can be read without authorization.
-			Disadvantage: Free version didn't support all of the player feature we wanted we ended up switching to a paid account. We also considered YouTube but YouTube requires authorization to read tags. The YouTube API also supports temporal tagging. When we started Vimeo API might have been better then YouTube but now I think YouTube may be better.
-		SoundCloud:
-			Advantage :  Lightweight and easy to use API
-			Disadvantage : web and javascript only we will need to build proxy services for native playback outside of a browser
-		AssetStore:
-			Advantage :  Azure is fast, easy. Our service also translates XMP meta data into scene tags
-			Disadvantage : No export back to XMP yet. No other web API outside of Azue. Might be nice to support flicker, instgarm or picasa…
-	
-	Requested Features
+Requested Features
 	
 	Test group1 Digital City
 		Zoned Random Images
