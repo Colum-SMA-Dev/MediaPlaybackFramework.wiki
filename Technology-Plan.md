@@ -8,9 +8,9 @@ Disadvantage : Possible logical and parsing errors. Maybe need a lint checker
 
 Azure
 
-		Advantage : Azure made it very easy to deploy and scale web services, blob storage and mongoDB
+>Advantage : Azure made it very easy to deploy and scale web services, blob storage and mongoDB
 
-		Disadvantage :  Not free costing us about $100 a month to maintain
+>Disadvantage :  Not free costing us about $100 a month to maintain
 
 Node.js 
 		Advantage : 
