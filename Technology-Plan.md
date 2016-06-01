@@ -1,4 +1,4 @@
-Technology Plan
+Advantages and Disadvantages of current technology choices
 	
 JSON for Scene 
 
@@ -16,7 +16,7 @@ Node.js
 
 >Advantage : 
 
->Disadvantage :
+>Disadvantage : moving target lots of updates
 
 Web Services
 
@@ -25,12 +25,12 @@ Vimeo
 
 >Disadvantage: Free version didn't support all of the player feature we wanted we ended up switching to a paid account. We also considered YouTube but YouTube requires authorization to read tags. The YouTube API also supports temporal tagging. When we started Vimeo API might have been better then YouTube but now I think YouTube may be better.
 
-SoundCloud:
+**SoundCloud**
 >Advantage :  Lightweight and easy to use API
 
 >Disadvantage : web and javascript only we will need to build proxy services for native playback outside of a browser
 
-AssetStore:
+**AssetStore**
 >Advantage :  Azure is fast, easy. Our service also translates XMP meta data into scene tags
 
 >Disadvantage : No export back to XMP yet. No other web API outside of Azue. Might be nice to support flicker, instgarm or picasa…
