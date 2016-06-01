@@ -1,13 +1,12 @@
-
-	
 Test group1 Digital City
 
-*Zoned Random Images
-*Video Subclips
+* Zoned Random Images
+* Video Subclips
+* 
 		
 Test group2 SonicExperience
 
-*FadeIn Fadeout audio
-*Crossfade audio
-*Audio Cues Consist of different sounds
-*Audio SubClips
+* FadeIn Fadeout audio
+* Crossfade audio
+* Audio Cues Consist of different sounds
+* Audio SubClips
