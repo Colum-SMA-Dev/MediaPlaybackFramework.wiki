@@ -1,8 +1,9 @@
 Technology Plan
 	
-JSON for Scene :
+JSON for Scene 
 
 Advantage : Simple syntax
+
 Disadvantage : Possible logical and parsing errors. Maybe need a lint checker
 
 Azure
