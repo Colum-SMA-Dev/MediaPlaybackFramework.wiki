@@ -11,10 +11,10 @@ Pilot Version Phase
 	
 Media Frameworks Language
 
-*Scene : collection of media objects and authoring/playback parameters
-*Parameter : Name value pair that the API understands
-*Theme : collection of tags (tag set). Themes can use simplified Boolean logic to create sets of tags. We currently support AND, OR and ()
-*Tag : keyword(s) for a media object
+* Scene : collection of media objects and authoring/playback parameters
+* Parameter : Name value pair that the API understands
+* Theme : collection of tags (tag set). Themes can use simplified Boolean logic to create sets of tags. We currently support AND, OR and ()
+* Tag : keyword(s) for a media object
 
 
 
