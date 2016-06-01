@@ -3,12 +3,11 @@ Welcome to the MediaPlaybackFramework wiki!
 [[Technology Stack]]
 
 ## Summary
-
-	Media Frameworks is a cross platform, cross language open media authoring, logging and playback API that strives towards open standards and simplicity. 
+>Media Frameworks is a cross platform, cross language open media authoring, logging and playback API that strives towards open standards and simplicity. 
 
 
 Pilot Version Phase
-	Lightweight approach, all browser based implementation. Create the simplest possible testable framework. Focus on images and simple transitions. Images will be tagged with XMP metadata this data will be parses into a MediaFrameworks scene file when it is uploaded.
+>Lightweight approach, all browser based implementation. Create the simplest possible testable framework. Focus on images and simple transitions. Images will be tagged with XMP metadata this data will be parses into a MediaFrameworks scene file when it is uploaded.
 	
 Media Frameworks Language
 
@@ -17,20 +16,8 @@ Media Frameworks Language
 *Theme : collection of tags (tag set). Themes can use simplified Boolean logic to create sets of tags. We currently support AND, OR and ()
 *Tag : keyword(s) for a media object
 
+	
 
-	
-Requested Features
-	
-	Test group1 Digital City
-		Zoned Random Images
-		Video Subclips
-		
-	Test group2 SonicExperience
-		FadeIn Fadeout audio
-		Crossfade audio
-		Audio Cues
-			Consist of different sounds
-		Audio SubClips
 		
 	
 Phased Approach
