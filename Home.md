@@ -1,6 +1,6 @@
 Welcome to the MediaPlaybackFramework wiki!
 
-[Technology Stack]
+[[Technology Stack]]
 
 ## Summary
 
