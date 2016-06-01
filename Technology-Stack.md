@@ -1,13 +1,16 @@
 ## Technology Stack
 
-	Azure : used to host web services we are currently using node.js, 
+* Azure : used to host web services we are currently using node.js, 
 		   document database we are currently using mongoDB to store scenes in JSON, 
 		   blog storage raw storage for image files 
-	Node.js packages
+*Node.js packages
 		Socket.io
 		Many many more node packages I can list them all if you like…
-	DataLayer 
+*DataLayer 
 		MongoDB holds scenes
+	
+	
+	
 	HTML
 		Javascript 
 			React https://facebook.github.io/react/
