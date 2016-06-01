@@ -11,8 +11,9 @@ Phase 2
 > Create other reference clients. WebGL, Python, C++ OpenGL or DierectX, Unity C#, MaxMSP Plugin, Epic Engine… Creating other clients will help us keep our API simple and flexible as we cross platforms and programming languages.
 
 Phase 3
-> Add features to API for more types of media with more specialized features/
-Audio/Video Sub clips
+> Add features to API for more types of media with more specialized features
+
+* Audio/Video Sub clips
 * 3D objects 
 * 3D Markers and camera control
 * Temporal Scene Editing
