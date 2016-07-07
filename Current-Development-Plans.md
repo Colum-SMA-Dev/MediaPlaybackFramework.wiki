@@ -26,7 +26,7 @@ node {
     }
 ```
 
-Using the generic node structure within the SceneGraph document might look something like
+Using the generic node structure within the SceneGraph document might look something like (more examples afterwards)
 
 ```javascript
 
@@ -102,6 +102,33 @@ var sceneGraph = {
 
 * Lots of freedom for students to understand or develop an understanding of creating both types of relationships discussed (hierarchical/relationship and association)
 * We might have to make a trade off using such a generic structure, being that the structure could allow for bad graphs to be generated.  How ever I think this may actually be a benefit with a University environment for the students.
+
+
+Another option of what it might look like - using an entirely flat structure - similarly to RDF
+
+``` javascript
+var sceneGraphNodes = [
+    {
+        type: "root",
+        _id: "graphTheme1",
+        parentNodeIds: [
+            
+        ],
+        childNodeIds: [
+            "city1", "city2", "city3", "city4", "city5", "city6"
+        ]
+    }, {
+        type: "city",
+        _id: "city1",
+        parentNodeIds: [
+            "graphTheme1","graphTheme2","graphTheme3"
+        ],
+        childNodeIds: [
+            "theme1", "theme2"
+        ]
+    }
+];
+```
 
 
 ### Implementation Details - This is the basic changes I've outlined and now implemented for plumbing in a new document into the framework front end wise 
