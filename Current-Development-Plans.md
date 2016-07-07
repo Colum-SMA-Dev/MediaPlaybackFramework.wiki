@@ -26,6 +26,66 @@ node {
     }
 ```
 
+Using the generic node structure within the SceneGraph document might look something like
+
+```javascript
+
+
+var sceneGraph = {
+    graphTheme1: {
+        city1: {
+            nodes: [
+                {
+                    _id: "",
+                    type: "",
+                    parentNodeIds: [
+
+                    ],
+                    childNodeIds: [
+
+                    ]
+                }, {
+                    _id: "",
+                    type: "",
+                    parentNodeIds: [
+
+                    ],
+                    childNodeIds: [
+
+                    ]
+                }
+            ]
+        },
+        city2: {
+            nodes: [
+                {},{} //detail excluded
+            ]
+        },
+        city3: {
+            nodes: [
+                {},{} //detail excluded
+            ]
+        },
+        city4: {
+            nodes: [
+                {},{} //detail excluded
+            ]
+        },
+        city5: {
+            nodes: [
+                {},{} //detail excluded
+            ]
+        },
+        city6: {
+            nodes: [
+                {},{} //detail excluded
+            ]
+        }
+    }
+};
+
+```
+
 Media Hub Development Plan
 - MediaHub will be changed to provide all socket io functionality for managing the named graph which map scenes
 - Matching the changes required in MediaPlaybackFrameworks
