@@ -86,6 +86,10 @@ var sceneGraph = {
 
 ```
 
+
+
+### Implementation Details - This is the basic changes I've outlined and now implemented for plumbing in a new document into the framework front end wise 
+
 Media Hub Development Plan
 - MediaHub will be changed to provide all socket io functionality for managing the named graph which map scenes
 - Matching the changes required in MediaPlaybackFrameworks
