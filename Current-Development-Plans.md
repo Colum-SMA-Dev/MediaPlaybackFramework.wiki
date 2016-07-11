@@ -25,6 +25,7 @@ node {
      _id: node id ?
     }
 ```
+### Proposed Structure within the MediaPlaybackFramework UI
 
 Using the generic node structure within the SceneGraph document might look something like (more examples afterwards)
 
@@ -105,6 +106,8 @@ var sceneGraph = {
 
 
 Another option of what it might look like - using an entirely flat structure - similarly to RDF
+
+### Proposed output structure for drawing the graph
 
 ``` javascript
 var sceneGraphNodes = [
