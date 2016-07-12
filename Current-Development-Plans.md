@@ -266,6 +266,34 @@ var emptyThemeNode = {
 // We discussed both options - OPTION 1 was chosen, we do not need the links
 var sceneGraphNodesWithSingleCityNodes = [
     {
+        type: "Scene",
+        id: "Scene2",
+        name: "Scene2",
+        parentRelationshipIds: [
+            "ThemeRainy",
+            "ThemeGreen",
+            "ThemeBusy",
+            "ThemeTrams",
+            "ThemeCars",
+            "ThemeHappy"
+        ],
+        childRelationshipIds: []
+    },
+    {
+        type: "Scene",
+        id: "Scene1",
+        name: "Scene1",
+        parentRelationshipIds: [
+            "ThemeArt",
+            "ThemeGreat",
+            "ThemeBikes",
+            "ThemeDisruption",
+            "ThemeHappy",
+            "ThemeGraduation"
+        ],
+        childRelationshipIds: []
+    },
+    {
         type: "Theme",
         id: "ThemeBusy",
         name: "ThemeBusy",
