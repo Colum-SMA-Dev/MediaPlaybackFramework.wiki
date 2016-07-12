@@ -136,6 +136,8 @@ var sceneGraphNodes = [
 
 ## Worked on basic input, structure and output nodes for development purposes
 
+* TODO (Add scenes into the node structure)
+
 ```javascript
 //Two hand crafted scenes with a number of scenes
 var scenes = [
