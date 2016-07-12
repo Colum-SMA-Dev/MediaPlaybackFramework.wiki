@@ -263,7 +263,7 @@ var emptyThemeNode = {
 
 //OPTION 1: The output nodes we can give to D3 - Each theme is parented to a city node,
 // these city nodes are children of each of the graphThemes - this may hide the connection of the child of the city node to which graph theme they are to be applied too.
-// I think OPTION 2 may be more ideal - will discuss
+// We discussed both options - OPTION 1 was chosen, we do not need the links
 var sceneGraphNodesWithSingleCityNodes = [
     {
         type: "Theme",
