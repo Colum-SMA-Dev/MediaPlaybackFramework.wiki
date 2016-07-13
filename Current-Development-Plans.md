@@ -8,18 +8,19 @@
 ## Editor UI
 
 SceneGraph Document
+- Structured Document allowing generation and embedded storage of a node list suitable for automation of creating D3 graphs for sceneGroups
 - Collection of generic nodes
 
 SceneGraph Generic Node Document
 Thinking of a generic node structure
 - type
 - parentRelationships
-- childRelationships
+- childRelationships (* not required by D3 - may maintain for completeness)
 - _id
 
 ```javascript
 node {
-     type: [ Scene, Theme, City, Root{City, Movement, People}],
+     type: [ Scene, Theme, City, Root|GraphTheme{City, Movement, People - Hardcoded for now}],
      parentRelationships: [ collection of node _ids],
      childRelationships: [ collection of node _ids],
      _id: node id ?
@@ -104,7 +105,6 @@ var sceneGraph = {
 * Lots of freedom for students to understand or develop an understanding of creating both types of relationships discussed (hierarchical/relationship and association)
 * We might have to make a trade off using such a generic structure, being that the structure could allow for bad graphs to be generated.  How ever I think this may actually be a benefit with a University environment for the students.
 
-
 Another option of what it might look like - using an entirely flat structure - similarly to RDF
 
 ### Proposed output structure for drawing the graph
@@ -135,8 +135,6 @@ var sceneGraphNodes = [
 
 
 ## Worked on basic input, structure and output nodes for development purposes
-
-* TODO (Add scenes into the node structure)
 
 ```javascript
 //Two hand crafted scenes with a number of scenes
@@ -449,7 +447,7 @@ var sceneGraphNodesWithSingleCityNodes = [
 ];
 
 
-//OPTION 2 - Scene Graph nodes with unique city nodes per graph theme
+//OPTION 2 - Scene Graph nodes with unique city nodes per graph theme - Was proposed but we do not need the verbose nature of duplication of cities per GraphTheme
 var sceneGraphNodesWithUniqueCityForEachGraphTheme = [
     {
         type: "Theme",
@@ -648,7 +646,9 @@ var sceneGraphNodesWithUniqueCityForEachGraphTheme = [
 
 ```
 
-### Implementation Details - This is the basic changes I've outlined and now implemented for plumbing in a new document into the framework front end wise 
+### Implementation Details - This is the basic changes I've outlined and now implemented for plumbing in a new document into the framework front end wise.
+- These are complete, for create and listing the new document.
+- See below section for further implementation details
 
 Media Hub Development Plan
 - MediaHub will be changed to provide all socket io functionality for managing the named graph which map scenes
