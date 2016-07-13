@@ -684,3 +684,21 @@ MediaPlaybackFrameworks
 
 With the above completed I think we can start to work out the rest of the task (the main details)
 - Will then look at building the react components for actually doing the editing
+
+### Implementation Details - Getting the current SceneGraph prototype UI into the fully fledged project.
+
+SceneGraph UI
+- Be able to remove a selected scene
+- Scenes list needs to be selectable to display themes and tags
+- Theme Union needs to not be harder coded
+- Theme Union can include exports
+
+- Store scene graph state in store and into the database
+- Store changes to scene graph state
+- Adding a scene stores meta data into the document
+
+- Display scene graph structure in list/tree style manor
+- Allow themes to be dragged into the graph themes
+
+- Node list export and database save
+
