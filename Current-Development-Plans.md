@@ -136,6 +136,8 @@ var sceneGraphNodes = [
 
 ## Worked on basic input, structure and output nodes for development purposes
 
+# See Mock Data Page for more comprehensive examples
+
 ```javascript
 //Two hand crafted scenes with a number of scenes
 var scenes = [
