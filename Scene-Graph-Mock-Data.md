@@ -253,6 +253,7 @@ var sceneGraphNodesWithSingleCityNodes = [
  * Better data set
  * @type {{name: string, sceneIds: {}, graphThemes: {city: {Waterways: {ThemeWaterFlow: {}, ThemeRain: {}, ThemeFresh: {}}, Chicago: {ThemeArt: {ThemePainting: {}, ThemePublicAttractions: {ThemeGallery: {}}}, ThemeGreat: {}, Waterways: {ThemeWaterFlow: {}, ThemeRain: {}, ThemeFresh: {}}}, Manchester: {ThemeArt: {ThemeMuseam: {}}, Waterways: {ThemeWaterFlow: {}, ThemeRain: {}, ThemeFresh: {}}}, Beijing: {ThemeSmog: {}, ThemeIndustry: {ThemeDanger: {}, ThemeBusy: {}}}, Dalian: {}, KualaLumpur: {}, Seoul: {}, Chengdu: {}, HongKong: {}, Shenyang: {}, Panjin: {}}, people: {Poverty: {ThemeHunger: {}, ThemeFastfood: {}}, Chicago: {ThemetFastfood: {}}, Manchester: {ThemeTakeaways: {}}, Beijing: {ThemeStreetFood: {}}, Dalian: {}, KualaLumpur: {}, Seoul: {}, Chengdu: {}, HongKong: {}, Shenyang: {}, Panjin: {}}, movement: {Transport: {ThemeRoads: {ThemeCars: {}}}, Chicago: {Transport: {ThemeRoads: {ThemeCars: {}}}}, Manchester: {Transport: {ThemeRoads: {ThemeCars: {}}}}, Beijing: {Transport: {ThemeRoads: {ThemeCars: {}}}}, Dalian: {}, KualaLumpur: {}, Seoul: {}, Chengdu: {}, HongKong: {}, Shenyang: {}, Panjin: {}}}}}
  */
+/* sceneGraph can be modified to be more complex and fullfilled - I can use my tool to generate nodelists on the fly so let me know if you need me to do this*/
 var sceneGraph = {
     'name': "name of graph",
     'sceneIds': {},
