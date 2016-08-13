@@ -27,3 +27,12 @@
 
 Each operation that adds or modifies a Scene Graph Document will trigger the save functionality, to store the document.
 - Part of this process is also to export a node list that is suitable for the graphing technology to draw out the graph.
+
+## Implementation details within the framework and services for media frameworks
+
+MediaPlaybackFramework
+- The UI tools and document create exists within the react application.
+
+MediaHub
+- The web socket service provides the functionality to load, save and update the scene graph documents.
+- The same pattern was used for scene graphs compared to singular scenes
