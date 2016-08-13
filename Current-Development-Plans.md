@@ -1,3 +1,5 @@
+### This page was created during development - a migration process to turn this into full and more appropriate documentation is required
+
 ## Image Resizing
 - During the upload process
 - Upload both a thumbnail and medium (resized) version of the uploaded images.
