@@ -462,7 +462,9 @@ Within the repository/test folder - a test-node-export-for-scene-graph.js file e
 
 Steps to create a merged scene graph document.
 1. Access the database to create a javascript list of each of the scene graph documents for merging [( see test-node-export-for-scene-graph.js var sceneGraphs = [] )]
+
 2. You can run this script piping the output the a singular file
+
 3. The output is a merged list for property nodeList
 
 
