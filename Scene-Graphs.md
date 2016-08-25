@@ -447,3 +447,22 @@ var sceneGraph = {
         };
 
 ```
+
+
+### Generating a merged scene graph 
+
+The merged scene graph concept was created from the GDC 2016 event.  A merged scene graph is the process in which a number of small scene graphs are merged.
+
+The merge process was done (for rapid development) to merge the D3 node list - stored in the document using the key nodeList.  Each scene graphs node list can be merged effectively by using id, type and children.  Children for the same nodes id are merged.
+Rationale for rapid development: By using the node list, the current graph editing process can remain solely responsible for maintaining an up to date.  The node list merging process then does not require any access for anything
+
+The current process to merge graphs is partially a manual process.
+
+Within the repository/test folder - a test-node-export-for-scene-graph.js file exists, this includes all the non manual work for merging a scene graph document.
+
+Steps to create a merged scene graph document.
+1. Access the database to create a javascript list of each of the scene graph documents for merging [( see test-node-export-for-scene-graph.js var sceneGraphs = [] )]
+2. You can run this script piping the output the a singular file
+3. The output is a merged list for property nodeList
+
+
