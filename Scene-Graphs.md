@@ -476,3 +476,7 @@ Steps to create a merged scene graph document.
 ```javascript
 db.getCollection('mediaSceneGraphs').find({name : { $in: [/New HK_Scene/,/Shenyang-final demo/,/PANJIN-new/,/KL_SceneGraph03/,/SEOUL/,/Chengdu demo2/,/dalian-demo-test/,/Beijing_SceneGraph/,/CHI scenegraph/,/Manchester Final/] }})
 ```
+
+### Scene Graph Document UI
+
+![](https://github.com/Colum-SMA-Dev/MediaPlaybackFramework/blob/master/docs/BasicSceneEditorUIImplementation.png)
