@@ -468,4 +468,11 @@ Steps to create a merged scene graph document.
 
 3. The output is a merged list for property nodeList
 
+#### Suggestions for gathering data for merging
 
+* Use a database client to obtain the scene graphs for merging.
+** Example database command 
+
+```javascript
+db.getCollection('mediaSceneGraphs').find({name : { $in: [/New HK_Scene/,/Shenyang-final demo/,/PANJIN-new/,/KL_SceneGraph03/,/SEOUL/,/Chengdu demo2/,/dalian-demo-test/,/Beijing_SceneGraph/,/CHI scenegraph/,/Manchester Final/] }})
+```
