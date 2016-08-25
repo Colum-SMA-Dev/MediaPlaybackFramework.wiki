@@ -461,6 +461,7 @@ The current process to merge graphs is partially a manual process.
 Within the repository/test folder - a test-node-export-for-scene-graph.js file exists, this includes all the non manual work for merging a scene graph document.
 
 Steps to create a merged scene graph document.
+
 1. Access the database to create a javascript list of each of the scene graph documents for merging [( see test-node-export-for-scene-graph.js var sceneGraphs = [] )]
 
 2. You can run this script piping the output the a singular file
